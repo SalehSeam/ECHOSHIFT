@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>ECHO//SHIFT</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<link rel="stylesheet" href="styles/main.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script></head>
+<body><canvas id="c"></canvas>
+<div id="hud" hidden><div><b id="title"></b><br><span id="goal"></span><br><span id="falls"></span></div>
+<button data-a="pause">Pause</button><div id="hint" hidden><span id="hintText"></span><br><button data-a="more">Next hint (N)</button> <button data-a="hint">Hide (H)</button></div><button id="hintBtn" data-a="hint" hidden>Hint (H)</button><i id="cross">+</i>
+<div id="meter"><span id="echoText">Echo ready</span><div><div id="fill"></div></div></div></div>
+<div id="touch" hidden><div id="stick"><i></i></div><button id="jump">Jump</button><button id="echo">Echo</button><button id="flip">Flip</button><button id="time">Time</button><button id="dim">Dim</button><button id="four">4D</button></div>
+<div id="ui"><section><h1>ECHO//SHIFT</h1><p>Loading. If this stays, check your connection and serve the folder over http.</p></section></div>
+<script type="module" src="src/main.js"></script></body></html>
